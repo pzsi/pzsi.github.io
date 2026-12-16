@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="444" viewBox="0 0 800 444" role="img" aria-labelledby="title desc">
+<title id="title">通貨の信用循環とステーブルコインによる加速</title>
+<desc id="desc">従来はエコシステム、通貨の信用、利用者・利用機会の増加、エコシステムの拡充という循環。ステーブルコインが加わるとウォレットを通じた国境を越える利用が容易になり、循環が加速するという仮説。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#333"/></marker></defs>
+<rect width="800" height="444" fill="white"/>
+<g font-family="'Noto Sans CJK JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif" fill="#222" text-anchor="middle">
+<text x="200" y="28" font-size="19" font-weight="600">従来の信用循環</text>
+<text x="600" y="28" font-size="19" font-weight="600">ステーブルコインによる加速（仮説）</text>
+<path d="M400 45 V399" stroke="#ddd"/>
+
+<rect x="18" y="62" width="326" height="44" rx="4" fill="white" stroke="#333" stroke-width="1.1"/><text x="181.0" y="90" font-size="16" font-weight="400">エコシステム</text>
+<path d="M181.0 106 V129" stroke="#333" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="18" y="134" width="326" height="44" rx="4" fill="white" stroke="#333" stroke-width="1.1"/><text x="181.0" y="162" font-size="16" font-weight="400">通貨の信用</text>
+<path d="M181.0 178 V201" stroke="#333" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="18" y="206" width="326" height="44" rx="4" fill="white" stroke="#333" stroke-width="1.1"/><text x="181.0" y="234" font-size="16" font-weight="400">利用者・利用機会の増加</text>
+<path d="M181.0 250 V345" stroke="#333" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="18" y="350" width="326" height="44" rx="4" fill="white" stroke="#333" stroke-width="1.1"/><text x="181.0" y="378" font-size="16" font-weight="400">エコシステムの拡充</text>
+<path d="M344 372 H372 V84 H349" stroke="#333" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="418" y="62" width="326" height="44" rx="4" fill="white" stroke="#333" stroke-width="1.1"/><text x="581.0" y="90" font-size="16" font-weight="400">エコシステム</text>
+<path d="M581.0 106 V129" stroke="#333" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="418" y="134" width="326" height="44" rx="4" fill="white" stroke="#333" stroke-width="1.1"/><text x="581.0" y="162" font-size="16" font-weight="400">通貨の信用</text>
+<path d="M581.0 178 V201" stroke="#333" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="418" y="206" width="326" height="44" rx="4" fill="#ededed" stroke="#333" stroke-width="1.6"/><text x="581.0" y="234" font-size="16" font-weight="600">ステーブルコインの普及</text>
+<path d="M581.0 250 V273" stroke="#333" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="418" y="278" width="326" height="44" rx="4" fill="#ededed" stroke="#333" stroke-width="1.6"/><text x="581.0" y="306" font-size="16" font-weight="600">国境を越えた利用の拡大</text>
+<path d="M581.0 322 V345" stroke="#333" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<rect x="418" y="350" width="326" height="44" rx="4" fill="white" stroke="#333" stroke-width="1.1"/><text x="581.0" y="378" font-size="16" font-weight="400">エコシステムのさらなる拡充</text>
+<path d="M744 372 H772 V84 H749" stroke="#333" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<text x="181" y="420" font-size="13" fill="#555">銀行口座・現金・既存の決済網</text>
+<text x="581" y="420" font-size="13" fill="#555">ウォレットによるアクセス障壁の低下</text>
+</g></svg>

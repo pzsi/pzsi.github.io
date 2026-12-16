@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://pzsi.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://pzsi.github.io/" rel="alternate" type="text/html" /><updated>2026-12-16T21:34:09+09:00</updated><id>https://pzsi.github.io/feed.xml</id><title type="html">the pole position club</title><author><name>Shu Ishii</name></author><entry xml:lang="ja"><title type="html">ステーブルコインについて</title><link href="https://pzsi.github.io/blog/ja/on-stablecoins/" rel="alternate" type="text/html" title="ステーブルコインについて" /><published>2026-12-16T00:00:00+09:00</published><updated>2026-12-16T00:00:00+09:00</updated><id>https://pzsi.github.io/blog/ja/on-stablecoins</id><content type="html" xml:base="https://pzsi.github.io/blog/ja/on-stablecoins/"><![CDATA[<p>先日、元日本銀行総裁である白川方明氏の講義を受けた。そこで語られていたテーマの一つが「通貨の信用」だった。</p>
+
+<p>そもそも通貨の信用とは何なのか。私はこれを、その通貨が将来においても価値を維持し、他者に受け入れられ、安心して利用できるという信頼であると捉えている。以下、通貨の信用はこの意味で用いる。</p>
+
+<p>白川氏は、通貨の信用は中央銀行だけで形成されるものではなく、金融機関や決済インフラ、法制度、国民の理解や信頼といった、社会のさまざまな要素からなる<a href="https://www.boj.or.jp/about/press/koen_2011/ko110530a.htm">エコシステムによって支えられる</a>という趣旨の話をしていた。</p>
+
+<p>では、みんなが大好きなステーブルコインはどうだろうか。</p>
+
+<p>法定通貨担保型のステーブルコインは、これまたみんなが大好きな法定通貨との等価交換を前提としたトークンであり、その通貨の信用に依存している。一方で、ステーブルコインもまた、通貨の信用を支えるエコシステムの一部となり得る。白川氏の話に照らし合わせると、ステーブルコインの普及は、裏付けとなる通貨の信用を補強するのではないだろうか。もっとも、エコシステムを通じた信用の循環は以前から存在していたはずだ。ステーブルコインがもたらす変化は、その循環の加速にある。</p>
+
+<p><img src="/assets/images/on-stablecoins/currency-credit-cycle.ja.svg" alt="従来の信用循環とステーブルコインによる信用循環の加速（仮説）" /></p>
+
+<hr />
+
+<p>ここで強調しておきたいのは、通貨の信用を支えるエコシステムは、ステーブルコインだけで構成されるものではないということだ。</p>
+
+<p>仮に<a href="https://www.youtube.com/watch?v=39A0BBji4-4">Mr.ハウス</a>が1キャップとの等価交換を保証するUSCPを発行し、モハビからキャピタル・ウェイストランドにまで普及させようとしたらどうなるか。決済インフラも交換拠点も利用者も限られているのであれば、せいぜいPip-Boy専用通貨に終わるだろう。ステーブルコインの発行と、それを機能させるエコシステムの構築は別の話である。</p>
+
+<p>ではドルはどうだろう。ユーロは？　円は？</p>
+
+<p>日本では小学生でさえインターネットで化粧品を買う。来年には小学生同士の会話も、おすすめのゲームから<a href="https://www.fsa.go.jp/policy/nisa2/know/#content2">おすすめの投資信託</a>に変わるかもしれない。ステーブルコインは、既にこれほど成熟したエコシステムに加わることになる。既存のエコシステムが成熟している通貨ほど、先述の信用の循環も機能しやすいと考えられる。</p>
+
+<hr />
+
+<p>つまり、より信用があり、より利便性の高い通貨が買われ、使われ、受け入れられていく。現在、ステーブルコイン市場を圧倒的に占めているのは米ドルだ。ステーブルコインへの資金流入がドル高をもたらす傾向も、<a href="https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar">既に観測されている</a>。</p>
+
+<p>かつては輸出競争力を高めるための通貨安競争が問題視された。これからも、自国通貨を刷って外貨を買ったり、金利を下げたりすることはできる。ただ、それが行き過ぎてインフレが進み、自国通貨の購買力が失われれば、国民が外貨を選ぶようになるかもしれない。実際、エクアドルはインフレや金融危機を経て、2000年に<a href="https://www.elibrary.imf.org/view/journals/001/2022/234/article-A001-en.xml">自国通貨を米ドルに置き換えた</a>。今では外貨預金口座を持たずとも、ウォレットを通じて外貨建てのステーブルコインを保有し、送金できる。こうした通貨代替は従来よりも<a href="https://www.elibrary.imf.org/view/journals/087/2026/021/article-A001-en.xml">急速かつ広範に起こり得る</a>。</p>
+
+<p>ここでいうエコシステムによる補強は、あくまで通貨の信用についてであって、為替価値についてではない。もっとも、先述のように、ステーブルコインの普及は為替にも影響を及ぼし得る。為替価値が高いからといって、その通貨が選ばれ続けるとは限らない。しかし、信用は通貨が選ばれ続ける理由になり得る。</p>
+
+<p>ステーブルコインは既存の通貨間競争を加速させる装置であり、その先には信用の弱い通貨が淘汰される時代が待っていると私は考えている。</p>
+
+<p>淘汰されるのは通貨だけではない。主流となるステーブルコインに対応できない決済インフラも、次第に競争力を失っていくだろう。信用の弱い通貨は利用者を失うだけでなく、自らの信用を支えてきたエコシステムまでも失っていく可能性がある。信用の循環は逆方向にも作用する。</p>
+
+<p>将来、国家の数は今とさほど変わらないかもしれないが、実質的に機能する通貨の数は大幅に減っているのではないだろうか。</p>]]></content><author><name>Shu Ishii</name></author><summary type="html"><![CDATA[先日、元日本銀行総裁である白川方明氏の講義を受けた。そこで語られていたテーマの一つが「通貨の信用」だった。]]></summary></entry><entry xml:lang="en"><title type="html">On Stablecoins</title><link href="https://pzsi.github.io/blog/en/on-stablecoins/" rel="alternate" type="text/html" title="On Stablecoins" /><published>2026-12-16T00:00:00+09:00</published><updated>2026-12-16T00:00:00+09:00</updated><id>https://pzsi.github.io/blog/en/on-stablecoins</id><content type="html" xml:base="https://pzsi.github.io/blog/en/on-stablecoins/"><![CDATA[<p>Recently, I attended a lecture by Masaaki Shirakawa, a former governor of the Bank of Japan. One of the topics he discussed was confidence in a currency.</p>
+
+<p>What exactly is confidence in a currency? I take it to mean the belief that a currency will retain its value over time, be accepted by others, and can be used without worry. This is what I mean by confidence throughout this post.</p>
+
+<p>Shirakawa’s point was that confidence in a currency is not established by the central bank alone, but is <a href="https://www.boj.or.jp/about/press/koen_2011/ko110530a.htm">supported by an ecosystem</a> consisting of various elements of society, including financial institutions, payment infrastructure, legal systems, and public understanding and trust.</p>
+
+<p>Now, what about everyone’s favorite stablecoins?</p>
+
+<p>Fiat-backed stablecoins are tokens designed to be redeemed at par for everyone’s other favorite thing: fiat money. They depend on confidence in the underlying currency. At the same time, stablecoins themselves can become part of the ecosystem that supports confidence in that currency. Following Shirakawa’s reasoning, could the adoption of stablecoins actually strengthen confidence in the underlying currency? Of course, this feedback loop between confidence and the ecosystem must have existed long before stablecoins. What stablecoins change is the speed of that loop.</p>
+
+<p><img src="/assets/images/on-stablecoins/currency-credit-cycle.en.svg" alt="The traditional currency confidence feedback loop and its acceleration through stablecoins (hypothesis)" /></p>
+
+<hr />
+
+<p>It is worth emphasizing that the ecosystem supporting a currency does not consist of stablecoins alone.</p>
+
+<p>What would happen if <a href="https://www.youtube.com/watch?v=39A0BBji4-4">Mr. House</a> issued USCP, guaranteed to be redeemable one-for-one for bottle caps, and tried to spread it from the Mojave to the Capital Wasteland? With limited payment infrastructure, exchange facilities, and users, it would probably end up as little more than a Pip-Boy-only currency. Issuing a stablecoin and building an ecosystem in which it can function are two different things.</p>
+
+<p>What about the dollar? The euro? The yen?</p>
+
+<p>In Japan, even elementary school kids buy cosmetics online. Next year, they might go from recommending video games to each other to <a href="https://www.fsa.go.jp/policy/nisa2/know/#content2">recommending mutual funds</a>. Stablecoins are entering ecosystems that are already this mature. The more developed a currency’s existing ecosystem is, the more readily the feedback loop described above is likely to work.</p>
+
+<hr />
+
+<p>In other words, currencies that command greater confidence and are easier to use will be bought, used, and accepted more widely. Today, the US dollar overwhelmingly dominates the stablecoin market. There is already <a href="https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar">evidence</a> that inflows into stablecoins tend to push the dollar higher.</p>
+
+<p>In the past, competitive currency devaluation aimed at boosting exports was seen as a problem. Countries can still print their own currency to buy foreign currencies or lower interest rates. But if this goes too far, inflation may rise and the domestic currency may lose purchasing power, prompting people to turn to foreign currencies. After experiencing inflation and a financial crisis, Ecuador <a href="https://www.elibrary.imf.org/view/journals/001/2022/234/article-A001-en.xml">replaced its own currency with the US dollar</a> in 2000. Today, people can hold and transfer foreign-currency stablecoins through a wallet without having a foreign-currency bank account. Currency substitution of this kind could occur <a href="https://www.elibrary.imf.org/view/journals/087/2026/021/article-A001-en.xml">faster and on a wider scale</a> than before.</p>
+
+<p>What I am talking about here is the strengthening of confidence in a currency through its ecosystem, not an appreciation of its exchange rate. As noted above, however, stablecoin adoption can also affect exchange rates. A high exchange rate does not guarantee that people will continue to choose a currency. Confidence in it, however, can give them a reason to do so.</p>
+
+<p>I see stablecoins as an accelerator of the competition that already exists between currencies. We may be heading toward an era in which currencies that command little confidence are gradually crowded out.</p>
+
+<p>And it is not just currencies that will be crowded out. Payment infrastructure that fails to accommodate the dominant stablecoins will gradually lose its competitiveness. Currencies that inspire little confidence may lose not only their users, but also the very ecosystems that have sustained confidence in them. The feedback loop can run in reverse, too.</p>
+
+<p>Might we end up with roughly the same number of countries as today, but far fewer currencies that actually function as money?</p>]]></content><author><name>Shu Ishii</name></author><summary type="html"><![CDATA[Recently, I attended a lecture by Masaaki Shirakawa, a former governor of the Bank of Japan. One of the topics he discussed was confidence in a currency.]]></summary></entry></feed>

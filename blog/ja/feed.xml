@@ -1,0 +1,20 @@
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>the pole position club (日本語)</title>
+    <link>https://pzsi.github.io/blog/ja/</link>
+    <description>今のところそう思ってること。</description>
+    <language>ja</language>
+    <dc:creator>Shu Ishii</dc:creator>
+    
+    <item>
+      <title>ステーブルコインについて</title>
+      <dc:creator>Shu Ishii</dc:creator>
+      <link>https://pzsi.github.io/blog/ja/on-stablecoins/</link>
+      <guid>https://pzsi.github.io/blog/ja/on-stablecoins/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <description>先日、元日本銀行総裁である白川方明氏の講義を受けた。そこで語られていたテーマの一つが「通貨の信用」だった。</description>
+    </item>
+    
+  </channel>
+</rss>
+

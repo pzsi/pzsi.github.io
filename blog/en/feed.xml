@@ -1,0 +1,20 @@
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>the pole position club (English)</title>
+    <link>https://pzsi.github.io/blog/en/</link>
+    <description>What I think for now.</description>
+    <language>en</language>
+    <dc:creator>Shu Ishii</dc:creator>
+    
+    <item>
+      <title>On Stablecoins</title>
+      <dc:creator>Shu Ishii</dc:creator>
+      <link>https://pzsi.github.io/blog/en/on-stablecoins/</link>
+      <guid>https://pzsi.github.io/blog/en/on-stablecoins/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
+      <description>Recently, I attended a lecture by Masaaki Shirakawa, a former governor of the Bank of Japan. One of the topics he discussed was confidence in a currency.</description>
+    </item>
+    
+  </channel>
+</rss>
+
