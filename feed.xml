@@ -1,38 +1,88 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://pzsi.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://pzsi.github.io/" rel="alternate" type="text/html" /><updated>2026-12-16T21:34:09+09:00</updated><id>https://pzsi.github.io/feed.xml</id><title type="html">the pole position club</title><author><name>Shu Ishii</name></author><entry xml:lang="ja"><title type="html">ステーブルコインについて</title><link href="https://pzsi.github.io/blog/ja/on-stablecoins/" rel="alternate" type="text/html" title="ステーブルコインについて" /><published>2026-12-16T00:00:00+09:00</published><updated>2026-12-16T00:00:00+09:00</updated><id>https://pzsi.github.io/blog/ja/on-stablecoins</id><content type="html" xml:base="https://pzsi.github.io/blog/ja/on-stablecoins/"><![CDATA[<p>先日、元日本銀行総裁である白川方明氏の講義を受けた。そこで語られていたテーマの一つが「通貨の信用」だった。</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://pzsi.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://pzsi.github.io/" rel="alternate" type="text/html" /><updated>2026-12-18T21:46:51+09:00</updated><id>https://pzsi.github.io/feed.xml</id><title type="html">the pole position club</title><author><name>Shu Ishii</name></author><entry xml:lang="ja"><title type="html">Codexの余命</title><link href="https://pzsi.github.io/blog/ja/codex-days-are-numbered/" rel="alternate" type="text/html" title="Codexの余命" /><published>2026-12-18T00:00:00+09:00</published><updated>2026-12-18T00:00:00+09:00</updated><id>https://pzsi.github.io/blog/ja/codex-days-are-numbered</id><content type="html" xml:base="https://pzsi.github.io/blog/ja/codex-days-are-numbered/"><![CDATA[<p>間違いなく私はAI中毒である。今のところ、効く薬は生身の人間と話すことと、バーベルを持つことくらいだ。</p>
 
-<p>そもそも通貨の信用とは何なのか。私はこれを、その通貨が将来においても価値を維持し、他者に受け入れられ、安心して利用できるという信頼であると捉えている。以下、通貨の信用はこの意味で用いる。</p>
+<p>かつて圧倒的な現金主義者だった私は、便利な決済サービスを手に入れてあっさり現金主義を捨てた。AIなんてヘンテコな回答しかしないと思っていた私も、同じような末路をたどった。</p>
 
-<p>白川氏は、通貨の信用は中央銀行だけで形成されるものではなく、金融機関や決済インフラ、法制度、国民の理解や信頼といった、社会のさまざまな要素からなる<a href="https://www.boj.or.jp/about/press/koen_2011/ko110530a.htm">エコシステムによって支えられる</a>という趣旨の話をしていた。</p>
-
-<p>では、みんなが大好きなステーブルコインはどうだろうか。</p>
-
-<p>法定通貨担保型のステーブルコインは、これまたみんなが大好きな法定通貨との等価交換を前提としたトークンであり、その通貨の信用に依存している。一方で、ステーブルコインもまた、通貨の信用を支えるエコシステムの一部となり得る。白川氏の話に照らし合わせると、ステーブルコインの普及は、裏付けとなる通貨の信用を補強するのではないだろうか。もっとも、エコシステムを通じた信用の循環は以前から存在していたはずだ。ステーブルコインがもたらす変化は、その循環の加速にある。</p>
-
-<p><img src="/assets/images/on-stablecoins/currency-credit-cycle.ja.svg" alt="従来の信用循環とステーブルコインによる信用循環の加速（仮説）" /></p>
+<p><a href="https://www.jafp.or.jp/aim/cfp/cfp_exam/">CFP試験</a>は全6課目に一発で合格したが、試験勉強にまでAIを持ち込んだ。過去問の傾向についてあれこれ分析したり、時事問題の出題予測をさせたりもした。金融や税制の小難しい文章について、友人とくだらない話をするような感覚で、ふたつの意味で糞みたいな例えを交えながら理解を試みることができる。実際の先生方を相手にするとなかなか難しい体験かもしれない。</p>
 
 <hr />
 
-<p>ここで強調しておきたいのは、通貨の信用を支えるエコシステムは、ステーブルコインだけで構成されるものではないということだ。</p>
+<p>そんな私を最近悩ませているのが、<a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits">ChatGPTとCodexの利用枠の統合</a>である。</p>
 
-<p>仮に<a href="https://www.youtube.com/watch?v=39A0BBji4-4">Mr.ハウス</a>が1キャップとの等価交換を保証するUSCPを発行し、モハビからキャピタル・ウェイストランドにまで普及させようとしたらどうなるか。決済インフラも交換拠点も利用者も限られているのであれば、せいぜいPip-Boy専用通貨に終わるだろう。ステーブルコインの発行と、それを機能させるエコシステムの構築は別の話である。</p>
+<p>どうやら最初に影響を受けたのは上位プランの利用者だったようだ。私も利用枠の減り方を観察し始めた。数日は特に問題なかったが、Businessプランで画像を生成した際に、Codexの利用枠が減っていることに気がついた。</p>
 
-<p>ではドルはどうだろう。ユーロは？　円は？</p>
+<p>まさかと思い、少し会話をしてみた。それでも減るではないか。</p>
 
-<p>日本では小学生でさえインターネットで化粧品を買う。来年には小学生同士の会話も、おすすめのゲームから<a href="https://www.fsa.go.jp/policy/nisa2/know/#content2">おすすめの投資信託</a>に変わるかもしれない。ステーブルコインは、既にこれほど成熟したエコシステムに加わることになる。既存のエコシステムが成熟している通貨ほど、先述の信用の循環も機能しやすいと考えられる。</p>
+<p>開発と会話を並行していたら、あっという間に利用枠が尽きた。幸い、もう片方のPlusプランはまだ生きている。そもそもChatGPTを開くたびに謎の機能が増えていたり、あの機能はどこへいったのかと思うくらい頻繁にアップデートが行われている。新機能のアナウンスも盛んである。しかし、いざ使おうとすると、「これを使うとCodexの利用枠が減るのではないか」という疑念が生じる。</p>
+
+<p>AIを使うために金を払っているのに、いかにAIを使わないかを考えるようになってしまった。</p>
+
+<p>とはいえ、OpenAIも<a href="https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/">随分と金に苦労しているらしい</a>。巨額の資金を調達しては、巨額の資金を消費する。昨今は<a href="https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/">AIバブルの崩壊を懸念する声</a>も増えている。そう考えると、<a href="https://www.anthropic.com/news/ipo-close">Anthropicの上場</a>は見事だったと思う。この手の企業に対する市場の見方が厳しくなりつつある中で、よくあれだけの資金を調達したものだ。</p>
+
+<p>Anthropicの株価は上場来最高値を更新し、OpenAIも来春には上場かと騒がれている。その一方で、OpenAIの公式コミュニティでは、利用者が今にも丸太を担いでオフィスに押しかけそうな勢いである。</p>
+
+<p>しかし、ハイパースケールにも循環取引にも興味がない。私は推論と開発さえできればよいのだ。</p>
+
+<p>本当に金の問題なのだろうか。まさかアルトマンとアモデイは、我々がAIと接する時間までコントロールしようとしているのではないか。いや、もしかすると彼らにそうしろと命じたのはAstraとOpusなのかもしれない。</p>
+
+<p>こういう時にバーベルを握るのである。</p>
 
 <hr />
 
-<p>つまり、より信用があり、より利便性の高い通貨が買われ、使われ、受け入れられていく。現在、ステーブルコイン市場を圧倒的に占めているのは米ドルだ。ステーブルコインへの資金流入がドル高をもたらす傾向も、<a href="https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar">既に観測されている</a>。</p>
+<p>月額20ドルで通い放題のジムができたとしよう。当然、客は殺到する。経営者も設備を増やすが、それにも限界がある。そこで月額20ドルは据え置き、全設備共通で週10時間までという制限を設けることにした。プールで2時間泳げば、筋トレに使える時間も2時間減る。もっと利用したければ月額100ドルのプランに変更してもらう。経営者の立場になって考えれば、理解できなくもない。</p>
 
-<p>かつては輸出競争力を高めるための通貨安競争が問題視された。これからも、自国通貨を刷って外貨を買ったり、金利を下げたりすることはできる。ただ、それが行き過ぎてインフレが進み、自国通貨の購買力が失われれば、国民が外貨を選ぶようになるかもしれない。実際、エクアドルはインフレや金融危機を経て、2000年に<a href="https://www.elibrary.imf.org/view/journals/001/2022/234/article-A001-en.xml">自国通貨を米ドルに置き換えた</a>。今では外貨預金口座を持たずとも、ウォレットを通じて外貨建てのステーブルコインを保有し、送金できる。こうした通貨代替は従来よりも<a href="https://www.elibrary.imf.org/view/journals/087/2026/021/article-A001-en.xml">急速かつ広範に起こり得る</a>。</p>
+<p>ちなみにジムに関していえば、私は賛成である。3種目さえできればいいからである。AIに関しても、統合によって利用者が減り、結果として私の使える量が増えるのであれば歓迎である。</p>
 
-<p>ここでいうエコシステムによる補強は、あくまで通貨の信用についてであって、為替価値についてではない。もっとも、先述のように、ステーブルコインの普及は為替にも影響を及ぼし得る。為替価値が高いからといって、その通貨が選ばれ続けるとは限らない。しかし、信用は通貨が選ばれ続ける理由になり得る。</p>
+<p>AIを普及させるために、様々な機能を比較的安価に提供した。結果として利用者が増え、計算資源が足りなくなった。そこで利用を制限することにした。仮にそういう事情だとしよう。以前できていたことができなくなる、あるいは制限されるというのは、最初からできないことよりも受け入れ難い。利用者を獲得するために提供した機能が、今度は利用者を失う理由になるかもしれない。</p>
 
-<p>ステーブルコインは既存の通貨間競争を加速させる装置であり、その先には信用の弱い通貨が淘汰される時代が待っていると私は考えている。</p>
+<hr />
 
-<p>淘汰されるのは通貨だけではない。主流となるステーブルコインに対応できない決済インフラも、次第に競争力を失っていくだろう。信用の弱い通貨は利用者を失うだけでなく、自らの信用を支えてきたエコシステムまでも失っていく可能性がある。信用の循環は逆方向にも作用する。</p>
+<p>先日、ChatGPTに新たに実装されたAIエージェント、コズワース（私が命名した）から通知が届いた。</p>
 
-<p>将来、国家の数は今とさほど変わらないかもしれないが、実質的に機能する通貨の数は大幅に減っているのではないだろうか。</p>]]></content><author><name>Shu Ishii</name></author><summary type="html"><![CDATA[先日、元日本銀行総裁である白川方明氏の講義を受けた。そこで語られていたテーマの一つが「通貨の信用」だった。]]></summary></entry><entry xml:lang="en"><title type="html">On Stablecoins</title><link href="https://pzsi.github.io/blog/en/on-stablecoins/" rel="alternate" type="text/html" title="On Stablecoins" /><published>2026-12-16T00:00:00+09:00</published><updated>2026-12-16T00:00:00+09:00</updated><id>https://pzsi.github.io/blog/en/on-stablecoins</id><content type="html" xml:base="https://pzsi.github.io/blog/en/on-stablecoins/"><![CDATA[<p>Recently, I attended a lecture by Masaaki Shirakawa, a former governor of the Bank of Japan. One of the topics he discussed was confidence in a currency.</p>
+<p>どうやらPlusプランでも順次統合が始まったらしい。</p>
+
+<p>ついに私にも余命宣告である。</p>]]></content><author><name>Shu Ishii</name></author><summary type="html"><![CDATA[間違いなく私はAI中毒である。今のところ、効く薬は生身の人間と話すことと、バーベルを持つことくらいだ。]]></summary></entry><entry xml:lang="en"><title type="html">Codex’s Days Are Numbered</title><link href="https://pzsi.github.io/blog/en/codex-days-are-numbered/" rel="alternate" type="text/html" title="Codex’s Days Are Numbered" /><published>2026-12-18T00:00:00+09:00</published><updated>2026-12-18T00:00:00+09:00</updated><id>https://pzsi.github.io/blog/en/codex-days-are-numbered</id><content type="html" xml:base="https://pzsi.github.io/blog/en/codex-days-are-numbered/"><![CDATA[<p>I am, without a doubt, addicted to AI. So far, the only remedies that seem to work are talking to actual human beings and picking up a barbell.</p>
+
+<p>I used to be a die-hard believer in cash. Then I got my hands on a convenient payment app and promptly abandoned my principles. The version of me who thought AI was only good for giving ridiculous answers met a similar fate.</p>
+
+<p>I passed all six sections of the <a href="https://www.jafp.or.jp/aim/cfp/cfp_exam/">CFP exam</a> on my first attempt at each, and I even brought AI into my exam prep. I had it analyze patterns in past exams and predict which current events might come up. I could work my way through convoluted passages on finance and taxation by chatting as casually as I would with a friend, using shitty analogies in both senses of the word. I suspect that would be a little harder to pull off with an actual instructor.</p>
+
+<hr />
+
+<p>What’s been bothering me lately is the <a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits">merger of ChatGPT and Codex usage limits</a>.</p>
+
+<p>Apparently, users on the higher-tier plans were the first to be affected. I started keeping an eye on my own usage. Everything seemed fine for a few days, until I generated an image on my Business plan and noticed that my remaining Codex allowance had gone down.</p>
+
+<p>Surely not. I tried having a little chat. That ate into it too.</p>
+
+<p>Between coding and chatting, I burned through my allowance in no time. Fortunately, my other plan, Plus, was still alive. ChatGPT gets updated so frequently that every time I open it, there’s either some mysterious new feature or I’m wondering where an old one went. There’s certainly no shortage of announcements about new features. But whenever I’m about to try one, I find myself wondering, “Is this going to eat into my Codex allowance?”</p>
+
+<p>I’m paying to use AI, and yet here I am, trying to figure out how not to use it.</p>
+
+<p>Then again, OpenAI <a href="https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/">seems to be having quite a bit of trouble getting its hands on money</a>. It raises enormous sums of money and burns through enormous sums of money. There’s also been growing concern about <a href="https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/">the AI bubble bursting</a>. In that light, I think <a href="https://www.anthropic.com/news/ipo-close">Anthropic’s IPO</a> was quite a feat. I’m impressed they managed to raise that much money at a time when the market was becoming increasingly skeptical of companies like theirs.</p>
+
+<p>Anthropic’s stock has hit an all-time high, and there’s talk of OpenAI going public as early as next spring. Meanwhile, judging by the mood on OpenAI’s official community forum, the users look about ready to march on its offices with a battering ram.</p>
+
+<p>But I have no interest in hyperscaling or circular financing. I just want to be able to reason and write code with AI.</p>
+
+<p>Is this really about money? Could Altman and Amodei be trying to control even the amount of time we spend interacting with AI? Or perhaps it was Astra and Opus who told them to do it.</p>
+
+<p>This is when I pick up a barbell.</p>
+
+<hr />
+
+<p>Suppose a gym opens offering unlimited access for $20 a month. Naturally, people flock to it. The owner adds more equipment, but there’s only so much they can do. So they keep the monthly fee at $20 and introduce a 10-hour weekly limit across all facilities. Spend two hours in the pool and you have two fewer hours to lift weights. If you want more, you’ll have to switch to the $100-a-month plan. From the owner’s perspective, I can see the logic.</p>
+
+<p>Incidentally, I’d be in favor of this at the gym. I only need three lifts. As for AI, if merging the usage limits drives people away and leaves me with more to use, I’m all for it.</p>
+
+<p>To encourage widespread adoption of AI, they made a wide range of features available at relatively low prices. More people started using them, and they ran out of computing resources. So they decided to restrict usage. Let’s assume that’s what happened. Losing the ability to do something you could previously do, or having that ability restricted, is harder to accept than never having been able to do it in the first place. The very features they offered to attract users may now give those users a reason to leave.</p>
+
+<hr />
+
+<p>The other day, I received a notification from Codsworth (I named him), an AI agent recently added to ChatGPT.</p>
+
+<p>Apparently, the rollout of shared usage limits had begun for Plus users too.</p>
+
+<p>I’d finally been told how much time I had left.</p>]]></content><author><name>Shu Ishii</name></author><summary type="html"><![CDATA[I am, without a doubt, addicted to AI. So far, the only remedies that seem to work are talking to actual human beings and picking up a barbell.]]></summary></entry><entry xml:lang="en"><title type="html">On Stablecoins</title><link href="https://pzsi.github.io/blog/en/on-stablecoins/" rel="alternate" type="text/html" title="On Stablecoins" /><published>2026-12-16T00:00:00+09:00</published><updated>2026-12-16T00:00:00+09:00</updated><id>https://pzsi.github.io/blog/en/on-stablecoins</id><content type="html" xml:base="https://pzsi.github.io/blog/en/on-stablecoins/"><![CDATA[<p>Recently, I attended a lecture by Masaaki Shirakawa, a former governor of the Bank of Japan. One of the topics he discussed was confidence in a currency.</p>
 
 <p>What exactly is confidence in a currency? I take it to mean the belief that a currency will retain its value over time, be accepted by others, and can be used without worry. This is what I mean by confidence throughout this post.</p>
 
@@ -66,4 +116,38 @@
 
 <p>And it is not just currencies that will be crowded out. Payment infrastructure that fails to accommodate the dominant stablecoins will gradually lose its competitiveness. Currencies that inspire little confidence may lose not only their users, but also the very ecosystems that have sustained confidence in them. The feedback loop can run in reverse, too.</p>
 
-<p>Might we end up with roughly the same number of countries as today, but far fewer currencies that actually function as money?</p>]]></content><author><name>Shu Ishii</name></author><summary type="html"><![CDATA[Recently, I attended a lecture by Masaaki Shirakawa, a former governor of the Bank of Japan. One of the topics he discussed was confidence in a currency.]]></summary></entry></feed>
+<p>Might we end up with roughly the same number of countries as today, but far fewer currencies that actually function as money?</p>]]></content><author><name>Shu Ishii</name></author><summary type="html"><![CDATA[Recently, I attended a lecture by Masaaki Shirakawa, a former governor of the Bank of Japan. One of the topics he discussed was confidence in a currency.]]></summary></entry><entry xml:lang="ja"><title type="html">ステーブルコインについて</title><link href="https://pzsi.github.io/blog/ja/on-stablecoins/" rel="alternate" type="text/html" title="ステーブルコインについて" /><published>2026-12-16T00:00:00+09:00</published><updated>2026-12-16T00:00:00+09:00</updated><id>https://pzsi.github.io/blog/ja/on-stablecoins</id><content type="html" xml:base="https://pzsi.github.io/blog/ja/on-stablecoins/"><![CDATA[<p>先日、元日本銀行総裁である白川方明氏の講義を受けた。そこで語られていたテーマの一つが「通貨の信用」だった。</p>
+
+<p>そもそも通貨の信用とは何なのか。私はこれを、その通貨が将来においても価値を維持し、他者に受け入れられ、安心して利用できるという信頼であると捉えている。以下、通貨の信用はこの意味で用いる。</p>
+
+<p>白川氏は、通貨の信用は中央銀行だけで形成されるものではなく、金融機関や決済インフラ、法制度、国民の理解や信頼といった、社会のさまざまな要素からなる<a href="https://www.boj.or.jp/about/press/koen_2011/ko110530a.htm">エコシステムによって支えられる</a>という趣旨の話をしていた。</p>
+
+<p>では、みんなが大好きなステーブルコインはどうだろうか。</p>
+
+<p>法定通貨担保型のステーブルコインは、これまたみんなが大好きな法定通貨との等価交換を前提としたトークンであり、その通貨の信用に依存している。一方で、ステーブルコインもまた、通貨の信用を支えるエコシステムの一部となり得る。白川氏の話に照らし合わせると、ステーブルコインの普及は、裏付けとなる通貨の信用を補強するのではないだろうか。もっとも、エコシステムを通じた信用の循環は以前から存在していたはずだ。ステーブルコインがもたらす変化は、その循環の加速にある。</p>
+
+<p><img src="/assets/images/on-stablecoins/currency-credit-cycle.ja.svg" alt="従来の信用循環とステーブルコインによる信用循環の加速（仮説）" /></p>
+
+<hr />
+
+<p>ここで強調しておきたいのは、通貨の信用を支えるエコシステムは、ステーブルコインだけで構成されるものではないということだ。</p>
+
+<p>仮に<a href="https://www.youtube.com/watch?v=39A0BBji4-4">Mr.ハウス</a>が1キャップとの等価交換を保証するUSCPを発行し、モハビからキャピタル・ウェイストランドにまで普及させようとしたらどうなるか。決済インフラも交換拠点も利用者も限られているのであれば、せいぜいPip-Boy専用通貨に終わるだろう。ステーブルコインの発行と、それを機能させるエコシステムの構築は別の話である。</p>
+
+<p>ではドルはどうだろう。ユーロは？　円は？</p>
+
+<p>日本では小学生でさえインターネットで化粧品を買う。来年には小学生同士の会話も、おすすめのゲームから<a href="https://www.fsa.go.jp/policy/nisa2/know/#content2">おすすめの投資信託</a>に変わるかもしれない。ステーブルコインは、既にこれほど成熟したエコシステムに加わることになる。既存のエコシステムが成熟している通貨ほど、先述の信用の循環も機能しやすいと考えられる。</p>
+
+<hr />
+
+<p>つまり、より信用があり、より利便性の高い通貨が買われ、使われ、受け入れられていく。現在、ステーブルコイン市場を圧倒的に占めているのは米ドルだ。ステーブルコインへの資金流入がドル高をもたらす傾向も、<a href="https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar">既に観測されている</a>。</p>
+
+<p>かつては輸出競争力を高めるための通貨安競争が問題視された。これからも、自国通貨を刷って外貨を買ったり、金利を下げたりすることはできる。ただ、それが行き過ぎてインフレが進み、自国通貨の購買力が失われれば、国民が外貨を選ぶようになるかもしれない。実際、エクアドルはインフレや金融危機を経て、2000年に<a href="https://www.elibrary.imf.org/view/journals/001/2022/234/article-A001-en.xml">自国通貨を米ドルに置き換えた</a>。今では外貨預金口座を持たずとも、ウォレットを通じて外貨建てのステーブルコインを保有し、送金できる。こうした通貨代替は従来よりも<a href="https://www.elibrary.imf.org/view/journals/087/2026/021/article-A001-en.xml">急速かつ広範に起こり得る</a>。</p>
+
+<p>ここでいうエコシステムによる補強は、あくまで通貨の信用についてであって、為替価値についてではない。もっとも、先述のように、ステーブルコインの普及は為替にも影響を及ぼし得る。為替価値が高いからといって、その通貨が選ばれ続けるとは限らない。しかし、信用は通貨が選ばれ続ける理由になり得る。</p>
+
+<p>ステーブルコインは既存の通貨間競争を加速させる装置であり、その先には信用の弱い通貨が淘汰される時代が待っていると私は考えている。</p>
+
+<p>淘汰されるのは通貨だけではない。主流となるステーブルコインに対応できない決済インフラも、次第に競争力を失っていくだろう。信用の弱い通貨は利用者を失うだけでなく、自らの信用を支えてきたエコシステムまでも失っていく可能性がある。信用の循環は逆方向にも作用する。</p>
+
+<p>将来、国家の数は今とさほど変わらないかもしれないが、実質的に機能する通貨の数は大幅に減っているのではないだろうか。</p>]]></content><author><name>Shu Ishii</name></author><summary type="html"><![CDATA[先日、元日本銀行総裁である白川方明氏の講義を受けた。そこで語られていたテーマの一つが「通貨の信用」だった。]]></summary></entry></feed>
